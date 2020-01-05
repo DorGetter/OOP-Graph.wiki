@@ -20,4 +20,4 @@ Example:
 3. Dgraph class.
 4. Algo graph class. 
 5. GUI User manual.
-6. Download manual. 
+
